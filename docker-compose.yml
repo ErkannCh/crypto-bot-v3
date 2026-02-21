@@ -1,0 +1,25 @@
+services:
+  ai-crypto:
+    build: .
+    env_file:
+      - .env
+    environment:
+      APP_CONFIG_DIR: /app/configs
+    profiles: ["dev"]
+
+  ai-crypto-paper:
+    build: .
+    env_file:
+      - .env
+    environment:
+      APP_ENV: paper
+      APP_CONFIG_DIR: /app/configs
+    profiles: ["paper"]
+
+  ai-crypto-prod:
+    build: .
+    environment:
+      APP_ENV: prod
+      APP_CONFIG_DIR: /app/configs
+    profiles: ["prod"]
+

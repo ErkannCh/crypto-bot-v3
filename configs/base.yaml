@@ -1,0 +1,16 @@
+app:
+  name: "ai-crypto"
+  timezone: "UTC"
+
+logging:
+  level: "INFO"
+  json: true
+
+exchange:
+  name: "binance"
+  candles_timeframe_source: "15m"
+
+env:
+  paper: false
+  dry_run: true
+
